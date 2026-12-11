@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 4s
+
+scrape_config:
+  - job_name: prometheus
+    static_configs: 
+      - target: ["prom-server:9090"]
